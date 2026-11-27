@@ -26,7 +26,7 @@ elif choice =="4":
    if b!=0:
      print("result is=", a/b)
    else:
-     print("CHUTIYA HAI KYA BE ZERO SE DIVIDE KR RHA HAI")
+     print("INFINITE")
   
 
     
